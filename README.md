@@ -16,6 +16,6 @@
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
 
 ---
-[![](https://komarev.com/ghpvc/?username=ExTwizzy&icon=0&color=white)](https://visitcount.itsvg.in)
+![Profile views](https://visitor-badge.laobi.icu/badge?page_id=ExTwizzy.ExTwizzy)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
